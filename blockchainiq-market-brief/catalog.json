@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "blockchainiq-market-brief",
+  "provider": "GrindFree",
+  "providerUrl": "https://grindfree.net",
+  "demo": { "title": "demo.sh", "language": "bash", "code": "node scripts/bq.mjs buy brief" },
+  "setup": ["cd blockchainiq-market-brief/scripts && npm install --silent", "Paid skills: export X402_PRIVATE_KEY from a dedicated Base wallet holding a few cents of USDC, or use bankr x402 call after preflight passes"],
+  "install": { "type": "bankr", "repoPath": "blockchainiq-market-brief", "command": "install the blockchainiq-market-brief skill from https://github.com/ronin93/blockchainiq-x402-bankr-skills/tree/main/blockchainiq-market-brief" }
+}

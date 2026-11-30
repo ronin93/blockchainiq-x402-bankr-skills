@@ -1,0 +1,20 @@
+{
+  "name": "blockchainiq-x402-bankr-skills",
+  "private": false,
+  "type": "module",
+  "dependencies": {
+    "@x402/evm": "^2.32.0",
+    "@x402/fetch": "^2.32.0",
+    "viem": "^2.58.8"
+  },
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Bankr skills that buy Blockchain IQ crypto data over x402 with a pinned quote, spend caps and untrusted-data framing.",
+  "scripts": {
+    "sync": "node scripts-sync.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "devDependencies": {
+    "yaml": "^2.9.1"
+  }
+}

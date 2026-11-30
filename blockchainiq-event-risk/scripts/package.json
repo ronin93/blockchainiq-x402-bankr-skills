@@ -1,0 +1,6 @@
+{
+  "name": "blockchainiq-x402-skill-scripts",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@x402/evm": "^2.32.0", "@x402/fetch": "^2.32.0", "viem": "^2.58.8" }
+}
